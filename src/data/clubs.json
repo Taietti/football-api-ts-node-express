@@ -1,0 +1,42 @@
+[
+    {    
+    "id": 1,
+    "name": "Real Madrid"
+    },
+    {    
+    "id": 2,
+    "name": "Barcelona"
+    },
+    {    
+    "id": 3,
+    "name": "Paris Saint-Germain"
+    },
+    {    
+    "id": 4,
+    "name": "Bayern Munich"
+    },
+    {    
+    "id": 5,
+    "name": "Milan"
+    },
+    {    
+    "id": 6,
+    "name": "Liverpool"
+    },
+    {    
+    "id": 7,
+    "name": "Manchester City"
+    },
+    {    
+    "id": 8,
+    "name": "Arsenal"
+    },
+    {    
+    "id": 9,
+    "name": "Juventus"
+    },
+    {    
+    "id": 10,
+    "name": "Chelsea"
+    }
+]
